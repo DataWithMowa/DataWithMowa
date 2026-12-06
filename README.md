@@ -1,21 +1,36 @@
-<div id="header" align="center">
-  <img src="https://media0.giphy.com/media/LaVp0AyqR5bGsC5Cbm/giphy.gif" width="100"/>
-</div>
+# 👋 Hi there! I'm Mowaninuola Umarudeen
 
-<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/mowaninuolaumarudeen/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-</div>
+**A Google Data Analytics Certified Data Analyst with 2+ years of experience in SQL, spreadsheets, data visualization tools and Python.**
 
-<div align="center">
-  <h1>👋 Hi there! I'm Mowaninuola Umarudeen <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h1>
-</div>
+---
 
-## About Me  
-- **📊 Data Analyst since 2024 | Building. Analyzing. Growing | One Project at a time.** 
-- **🤝 Looking to Collaborate On:** Anything related to data analysis! Let’s talk data.  
-- **⚡ What I Do In My Free Time:** I take data courses, I upskill and I sleep.  
+## 👩‍💻 About Me
+
+Since September 2024, I have built over 20 data projects and completed training with Quantum Analytics and the Google Data Analytics Certificate on Coursera. I come from a customer support background, so I understand the customer behind every number, and I look for the cause in the data. I am detailed, organised and I finish what I start. If your team needs an analyst who learns fast and delivers, let's talk.
+
+---
+
+## 🌟 Featured Project
+
+### Nigerian Fintech Customer Experience Analysis
+
+I collected 159,428 Google Play reviews of Opay, Palmpay, Moniepoint, Kuda and FairMoney, analysed 77,099 of them in BigQuery SQL, and built a live dashboard that shows what Nigerian users complain about most and how the apps compare. I tested my complaint tagging against 200 reviews I labelled by hand and reported the real accuracy, not just the best-looking number.
+
+- [Open the live dashboard](https://datastudio.google.com/reporting/064d13dc-5193-4bba-a11f-b23e9107cd24)
+- [Read the full documentation on GitHub](https://github.com/DataWithMowa/Nigerian-Fintech-Customer-Experience-Analysis)
+
+---
+
+## 🛠️ Tools and Skills
+
+| Area | Tools |
+|---|---|
+| Querying | SQL (BigQuery), including BigQuery ML, MySQl, PostgreSQL |
+| Spreadsheets | Excel, Google Sheets | 
+| Visualization | Power BI, Tableau, Looker Studio |
+| Programming | Python & its libraries |
+
+---
 
 ## Languages & Tools I Use  
 <div>
@@ -38,6 +53,7 @@
 ## Get In Touch  
 - **💼 LinkedIn:** [Mowaninuola Umarudeen](https://www.linkedin.com/in/mowaninuolaumarudeen/)  
 - **📧 Email:** [mowaninuolau@gmail.com](mailto:mowaninuolau@gmail.com)
+- **📍 Location:** Abuja, Nigeria | Open to remote opportunities
 
 ---
 
