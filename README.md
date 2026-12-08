@@ -1,12 +1,18 @@
 # Hi there! I'm Mowaninuola Umarudeen
 
-**A Google Data Analytics Certified Data Analyst with 2+ years of experience in SQL, spreadsheets, data visualization tools and Python.**
+**A Google Data Analytics Certified Data Analyst with over 2 years of hands-on experience in analysing data, identifying patterns and turning information into meaningful insights using SQL, Spreadsheets, Data Visualisation tools and Python Programming.**
 
 ---
 
 ## 👩‍💻 About Me
 
-Since September 2024, I have built over 20 data projects and completed training with Quantum Analytics and the Google Data Analytics Certificate on Coursera. I come from a customer support background, so I understand the customer behind every number, and I look for the cause in the data. I am detailed, organised and I finish what I start. If your team needs an analyst who learns fast and delivers, let's talk.
+Since September 2024, I have worked on over 20 data projects and completed professional training with Quantum Analytics and the Google Data Analytics Certificate programme on Coursera.
+
+My strengths lie in attention to detail, organisation, problem-solving and structured thinking. I enjoy bringing order to information, uncovering patterns, coordinating tasks and approaching responsibilities with care and precision. I am particularly interested in using data to solve problems, improve processes and support better decision-making.
+
+Beyond data analysis, I have strengths in leadership and people coordination, with an interest in recognising and developing people's abilities.
+
+I value responsibility, efficiency, patience and kindness. I am always willing to learn, take on challenges and make meaningful contributions to a team's goals or wherever I find myself. If you are looking for a detail-oriented analyst who is curious, dependable and committed to delivering quality work, let's talk.
 
 ---
 
