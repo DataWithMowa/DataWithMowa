@@ -1,4 +1,4 @@
-# 👋 Hi there! I'm Mowaninuola Umarudeen
+# Hi there! I'm Mowaninuola Umarudeen
 
 **A Google Data Analytics Certified Data Analyst with 2+ years of experience in SQL, spreadsheets, data visualization tools and Python.**
 
