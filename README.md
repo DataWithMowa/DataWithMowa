@@ -50,6 +50,13 @@ I collected 159,428 Google Play reviews of Opay, Palmpay, Moniepoint, Kuda and F
   <img src="https://img.icons8.com/?size=100&id=Ny0t2MYrJ70p&format=png&color=000000" title="Power BI" **alt="Power BI" width="40" height="40"/>
 </div>
 
+## Certifications
+
+- **Google Data Analytics Certificate** (WeTech, Coursera), *in progress, expected December 2026*
+- **Data Analyst Track: Excel, Power BI, PostgreSQL, Problem Solving**, Quantum Analytics, October 2026 ([View](https://drive.google.com/file/d/1VNM6NAXSR27nJJ86OuQO-WWXc86ZZTwW/view?usp=sharing))
+- **Data Science & Analytics**, HP LIFE, October 2024 ([View](https://drive.google.com/file/d/1x8yFy4Q3dFLGumwgHfceZ714GOvzjw4z/view?usp=sharing))
+- **Presenting Data**, HP LIFE, February 2025 ([View](https://drive.google.com/file/d/1e5lNJqzk6YOwfNDe82rhS8pUHbJBdRqe/view?usp=sharing))
+  
 ## Get In Touch  
 - **💼 LinkedIn:** [Mowaninuola Umarudeen](https://www.linkedin.com/in/mowaninuolaumarudeen/)  
 - **📧 Email:** [mowaninuolau@gmail.com](mailto:mowaninuolau@gmail.com)
