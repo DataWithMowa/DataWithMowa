@@ -74,5 +74,6 @@ I collected 159,428 Google Play reviews of Opay, Palmpay, Moniepoint, Kuda and F
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=DataWithMowa&theme=dark&background=000000)](https://git.io/streak-stats)
 
 
-
+## 🗂️ Check Out My Repositories Here:
+[My Repositories](https://github.com/DataWithMowa?tab=repositories)
 
