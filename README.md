@@ -58,7 +58,7 @@ I collected 159,428 Google Play reviews of Opay, Palmpay, Moniepoint, Kuda and F
 
 ## Certifications
 
-- **Google Data Analytics Certificate** (WeTech, Coursera), *in progress, expected December 2026*
+- **Google Data Analytics Professional Certificate: Spreadsheets, SQL, Tableau, Python** (WeTech, Coursera), ([View](https://drive.google.com/file/d/1I02MieQXHTRjgpZ5gYAfmpWzOVtEH1XL/view?usp=sharing))
 - **Data Analyst Track: Excel, Power BI, PostgreSQL, Problem Solving**, Quantum Analytics, October 2026 ([View](https://drive.google.com/file/d/1VNM6NAXSR27nJJ86OuQO-WWXc86ZZTwW/view?usp=sharing))
 - **Data Science & Analytics**, HP LIFE, October 2024 ([View](https://drive.google.com/file/d/1x8yFy4Q3dFLGumwgHfceZ714GOvzjw4z/view?usp=sharing))
 - **Presenting Data**, HP LIFE, February 2025 ([View](https://drive.google.com/file/d/1e5lNJqzk6YOwfNDe82rhS8pUHbJBdRqe/view?usp=sharing))
