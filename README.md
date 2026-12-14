@@ -66,7 +66,7 @@ I collected 159,428 Google Play reviews of Opay, Palmpay, Moniepoint, Kuda and F
 ## Get In Touch  
 - **💼 LinkedIn:** [Mowaninuola Umarudeen](https://www.linkedin.com/in/mowaninuolaumarudeen/)  
 - **📧 Email:** [mowaninuolau@gmail.com](mailto:mowaninuolau@gmail.com)
-- **📍 Location:** Abuja, Nigeria | Open to remote opportunities
+- **📍 Location:** Plateau, Nigeria | Open to remote opportunities
 
 ---
 
